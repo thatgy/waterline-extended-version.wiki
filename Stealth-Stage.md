@@ -9,3 +9,5 @@ Cone radius for guards
 - attack stage- rng determined
 - increase town death time
 - Dist from towns
+- crafting rec for different weapons--mines n stuff
+- basic if statments
